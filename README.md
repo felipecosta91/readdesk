@@ -107,7 +107,7 @@ Requer [Rust](https://rustup.rs). No Linux, as dependências estão em [build.ym
 cargo run --release
 ```
 
-Cada envio para a `main` gera os executáveis na aba **Actions**. Para publicar uma versão, atualize `version` no `Cargo.toml` e envie uma tag:
+Cada envio para a `main` gera os executáveis na aba **Actions**. Para publicar uma versão, atualize `version` no `Cargo.toml` e envie uma tag, ou crie a release pela página do GitHub. Os instaladores são anexados quando a action termina, em cerca de 10 minutos.
 
 ```bash
 git tag v0.1.0 && git push origin v0.1.0
