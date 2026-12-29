@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Redesk
+Comment=Acesso remoto na rede local
+Exec=redesk
+Icon=redesk
+Terminal=false
+Categories=Network;RemoteAccess;
+StartupWMClass=redesk
